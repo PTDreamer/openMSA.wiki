@@ -16,3 +16,23 @@ Welcome to the openMSA wiki!
 `./qt-unified-linux-x64-online.run`
 
 ### You will get something like:
+[[images/installer1.png]]
+click next
+[[images/installer2.png]]
+click skip
+[[images/installer3.png]]
+next again
+[[images/installer4.png]]
+choose the directory in which you want to install
+[[images/installer5.png]]
+make sure you select "Qt 5.12.2" and click next
+[[images/installer6.png]]
+accept the license and click next
+[[images/installer7.png]]
+click install
+[[images/installer8.png]]
+click next
+[[images/installer9.png]]
+click finish
+
+At this time Qt creator should open
