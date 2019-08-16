@@ -17,7 +17,9 @@ Welcome to the openMSA wiki!
 
 ### You will get something like:
 [[images/installer1.png]]
+click next
 [[images/installer2.png]]
+click skip
 [[images/installer3.png]]
 [[images/installer4.png]]
 [[images/installer5.png]]
