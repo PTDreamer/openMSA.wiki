@@ -27,6 +27,7 @@ choose the directory in which you want to install
 [[images/installer5.png]]
 make sure you select "Qt 5.12.2" and click next
 [[images/installer6.png]]
+accept the license and click next
 [[images/installer7.png]]
 [[images/installer8.png]]
 [[images/installer9.png]]
