@@ -29,5 +29,10 @@ make sure you select "Qt 5.12.2" and click next
 [[images/installer6.png]]
 accept the license and click next
 [[images/installer7.png]]
+click install
 [[images/installer8.png]]
+click next
 [[images/installer9.png]]
+click finish
+
+At this time Qt creator should open
