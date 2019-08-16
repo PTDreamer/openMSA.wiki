@@ -17,3 +17,11 @@ Welcome to the openMSA wiki!
 
 ### You will get something like:
 [[images/installer1.png]]
+[[images/installer2.png]]
+[[images/installer3.png]]
+[[images/installer4.png]]
+[[images/installer5.png]]
+[[images/installer6.png]]
+[[images/installer7.png]]
+[[images/installer8.png]]
+[[images/installer9.png]]
