@@ -14,3 +14,5 @@ Welcome to the openMSA wiki!
 ### Make it executable and run it with:
 `sudo chmod +x qt-unified-linux-x64-online.run` and then
 `./qt-unified-linux-x64-online.run`
+
+### You will get something like:
