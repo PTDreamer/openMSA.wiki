@@ -16,3 +16,4 @@ Welcome to the openMSA wiki!
 `./qt-unified-linux-x64-online.run`
 
 ### You will get something like:
+[[images/installer1.png]]
