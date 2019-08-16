@@ -1,6 +1,6 @@
 Welcome to the openMSA wiki!
 
-## How to compile
+## How to compile on Ubuntu desktop
 
 ### Starting from a prestine Ubuntu you first need to install the following:
 `sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev`
