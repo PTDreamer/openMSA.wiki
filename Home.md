@@ -1,0 +1,16 @@
+Welcome to the openMSA wiki!
+
+## How to compile
+
+### Starting from a prestine Ubuntu you first need to install the following:
+`sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev`
+
+### You also need to symlink your opengl library:
+`sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/libGL.so`
+
+### After that download the Qt installer with:
+`wget https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run`
+
+### Make it executable and run it with:
+`sudo chmod +x qt-unified-linux-x64-online.run` and then
+`./qt-unified-linux-x64-online.run`
