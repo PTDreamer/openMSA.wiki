@@ -21,7 +21,9 @@ click next
 [[images/installer2.png]]
 click skip
 [[images/installer3.png]]
+next again
 [[images/installer4.png]]
+choose the directory in which you want to install
 [[images/installer5.png]]
 [[images/installer6.png]]
 [[images/installer7.png]]
