@@ -59,6 +59,8 @@ and
 ### Go to the openMSA directory and build
 `cd`
 
+`cd code`
+
 `cd openMSA`
 
 `qmake`
@@ -67,6 +69,8 @@ and
 
 ### And do the same for openMSAGui
 `cd`
+
+`cd code`
 
 `cd openMSAGui`
 
