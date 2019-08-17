@@ -33,10 +33,17 @@ These instructions were tested on a prestine:
 
 so it looks like
 
-`var InstallComponents = [
-    "qt.qt5.5122.gcc_64",
-"qt.qt5.5122.qtcharts"
-]
+> var InstallComponents = [
+>     "qt.qt5.5122.gcc_64",
+> "qt.qt5.5122.qtcharts"
+> ]
 
-var InstallPath = "/opt/Qt"
-`
+> var InstallPath = "/opt/Qt"
+
+### Define the required variables
+`export QT_INSTALLER_DOWNLOAD_NAME="qt-unified-linux-x64-online.run"`
+and
+`export QT_INSTALLER_VARS="/home/YOUR_USER/code/non-interactive-qt-installer/ci/vars_linux.js"`
+
+### Then start Qt's installer with
+`xvfb-run --auto-servernum --error-file=/dev/stderr non-interactive-qt-installer/qt_installer.sh`
