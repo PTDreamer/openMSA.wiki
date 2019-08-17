@@ -49,3 +49,15 @@ and
 `non-interactive-qt-installer`
 
 `xvfb-run --auto-servernum --error-file=/dev/stderr ./qt_installer.sh`
+
+### Now add Qt to your path and define QT_DIR
+
+`export PATH=/opt/Qt/5.12.2/gcc_64/bin/:$PATH`
+
+`export QTDIR=/opt/Qt`
+
+### Go to the openMSA directory and build
+`cd`
+`cd openMSA`
+`qmake`
+`make`
