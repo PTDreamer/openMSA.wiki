@@ -47,7 +47,7 @@ Now click tools->option and make sure your compiler is set to gcc like the image
 `git clone https://github.com/PTDreamer/openMSA.git`
 `git clone https://github.com/PTDreamer/openMSAGui.git`
 
-### After that return to QtCreator click File->
+### After that return to QtCreator click File->Open File or Project and choose the file "~/code/openMSA/openmsa.pro"
 
 [[images/creator2.png]]
 [[images/creator3.png]]
