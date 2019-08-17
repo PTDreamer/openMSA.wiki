@@ -58,3 +58,6 @@ Now click tools->option and make sure your compiler is set to gcc like the image
 ### Now it is time to build and run, for that click the "play" button (the one inside the red rectangle below"
 [[images/creator5.png]]
 ### After a while you will see an icon like the one above (inside the green rectangle on the upper right), that means the openMSA backend is up and running.
+
+### Now for the gui. Again File->Open File or Project, select "~/code/openMSAGui/openmsagui.pro", click configure project and the hit the play button. After a while you will get something like the image below.
+[[images/gui.png]]
