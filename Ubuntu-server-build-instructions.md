@@ -58,6 +58,18 @@ and
 
 ### Go to the openMSA directory and build
 `cd`
+
 `cd openMSA`
+
 `qmake`
+
+`make`
+
+### And do the same for openMSAGui
+`cd`
+
+`cd openMSAGui`
+
+`qmake`
+
 `make`
