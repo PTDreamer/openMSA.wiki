@@ -40,3 +40,14 @@ At this time Qt creator should open
 Now click tools->option and make sure your compiler is set to gcc like the image below
 
 [[images/creator1.png]]
+
+### Now is time to clone the code from gitHub
+`cd`
+`mkdir code`
+`git clone https://github.com/PTDreamer/openMSA.git`
+`git clone https://github.com/PTDreamer/openMSAGui.git`
+
+### After that return to QtCreator click File->
+
+[[images/creator2.png]]
+[[images/creator3.png]]
