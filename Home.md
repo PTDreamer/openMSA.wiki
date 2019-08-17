@@ -61,3 +61,5 @@ Now click tools->option and make sure your compiler is set to gcc like the image
 
 ### Now for the gui. Again File->Open File or Project, select "~/code/openMSAGui/openmsagui.pro", click configure project and the hit the play button. After a while you will get something like the image below.
 [[images/gui.png]]
+
+### Note: By default the backend is configured to connect to simulated hardware, you will need to change the configuration in order to connect to real hardware.
