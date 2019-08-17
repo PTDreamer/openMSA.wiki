@@ -12,7 +12,7 @@ These instructions were tested on a prestine:
 `Codename:	bionic`
 
 ### Start by installing the necessary packages
-`sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev git xvfb`
+`sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev git xvfb libfontconfig`
 ### You also need to create a symlink to your opengl library
 `sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/libGL.so`
 ### Then clone all the needed repositories
@@ -46,4 +46,6 @@ and
 `export QT_INSTALLER_VARS="/home/YOUR_USER/code/non-interactive-qt-installer/ci/vars_linux.js"`
 
 ### Then start Qt's installer with
-`xvfb-run --auto-servernum --error-file=/dev/stderr non-interactive-qt-installer/qt_installer.sh`
+`non-interactive-qt-installer`
+
+`xvfb-run --auto-servernum --error-file=/dev/stderr ./qt_installer.sh`
