@@ -1,5 +1,19 @@
 ## How to compile on Ubuntu desktop
 
+These instructions were tested on a prestine:
+
+`uname -a`
+
+`Linux jose-virtual-machine 5.0.0-23-generic #24~18.04.1-Ubuntu SMP Mon Jul 29 16:12:28 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux`
+
+`lsb_release -a`
+
+`No LSB modules are available.`
+`Distributor ID:	Ubuntu`
+`Description:	Ubuntu 18.04.3 LTS`
+`Release:	18.04`
+`Codename:	bionic`
+
 ### Starting from a prestine Ubuntu you first need to install the following:
 `sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev git`
 
