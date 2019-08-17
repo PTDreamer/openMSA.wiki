@@ -3,7 +3,7 @@ Welcome to the openMSA wiki!
 ## How to compile on Ubuntu desktop
 
 ### Starting from a prestine Ubuntu you first need to install the following:
-`sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev`
+`sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev git`
 
 ### You also need to symlink your opengl library:
 `sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/libGL.so`
