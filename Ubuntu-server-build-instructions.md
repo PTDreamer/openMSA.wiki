@@ -10,3 +10,33 @@ These instructions were tested on a prestine:
 `Description:	Ubuntu 18.04.3 LTS`
 `Release:	18.04`
 `Codename:	bionic`
+
+### Start by installing the necessary packages
+`sudo apt install build-essential libusb-1.0-0-dev mesa-common-dev git xvfb`
+### You also need to create a symlink to your opengl library
+`sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/libGL.so`
+### Then clone all the needed repositories
+`cd`
+
+`mkdir code`
+
+`cd code`
+
+`git clone https://github.com/PTDreamer/openMSA.git`
+
+`git clone https://github.com/PTDreamer/openMSAGui.git`
+
+`git clone https://github.com/skalee/non-interactive-qt-installer.git` not part of the project but used as a helper for headless Qt installer
+
+### Edit the script file below
+`vi non-interactive-qt-installer/ci/vars_linux.js`
+
+so it looks like
+
+`var InstallComponents = [
+    "qt.qt5.5122.gcc_64",
+"qt.qt5.5122.qtcharts"
+]
+
+var InstallPath = "/opt/Qt"
+`
