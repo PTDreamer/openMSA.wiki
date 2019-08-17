@@ -46,7 +46,7 @@ and
 `export QT_INSTALLER_VARS="/home/YOUR_USER/code/non-interactive-qt-installer/ci/vars_linux.js"`
 
 ### Then start Qt's installer with
-`non-interactive-qt-installer`
+`cd non-interactive-qt-installer`
 
 `xvfb-run --auto-servernum --error-file=/dev/stderr ./qt_installer.sh`
 
